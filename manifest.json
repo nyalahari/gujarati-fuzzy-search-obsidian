@@ -1,0 +1,11 @@
+{
+  "id": "gujarati-fuzzy-search",
+  "name": "Gujarati Fuzzy Search",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Typo-tolerant Gujarati search for your notes. Finds notes even with spelling mistakes, silently — results only, no spelling suggestions. Fully offline.",
+  "author": "Gujarati Fuzzy Search contributors",
+  "authorUrl": "",
+  "fundingUrl": "",
+  "isDesktopOnly": false
+}
